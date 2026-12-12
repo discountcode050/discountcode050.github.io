@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://asimomer050-gif.github.io/sitemap.xml
