@@ -14,19 +14,22 @@
 <link rel="icon" href="/favicon.svg">
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif;background:#10162e;color:#fff}
-main{max-width:560px;margin:0 auto;padding:20px 16px 36px}
+main{max-width:1100px;margin:0 auto;padding:20px 16px 36px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;align-items:stretch}
 h1{font-size:28px;margin:8px 0 18px;text-align:center}
-.card{margin-bottom:22px;background:#fff;color:#17203f;border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.35)}
+.card{display:flex;flex-direction:column;background:#fff;color:#17203f;border-radius:22px;overflow:hidden;box-shadow:0 14px 40px rgba(0,0,0,.35)}
 .logo{display:flex;justify-content:center;padding:16px 16px 4px}
 .logo img{max-width:220px;max-height:90px;width:auto;height:auto;object-fit:contain}
 .card img.offer-img{display:block;width:100%;height:auto}
-.body{padding:18px}.desc{margin:0 0 14px;font-size:16px;line-height:1.9;text-align:center}.desc strong{display:block;font-size:19px;margin-bottom:4px}
+.body{padding:18px;display:flex;flex-direction:column;flex:1}.body a.offer{margin-top:auto}.desc{margin:0 0 14px;font-size:16px;line-height:1.9;text-align:center}.desc strong{display:block;font-size:19px;margin-bottom:4px}
 a.offer{display:block;border:0;border-radius:14px;padding:14px 18px;font-size:17px;font-weight:800;text-decoration:none;text-align:center;background:#f8155a;color:#fff}
-.home{display:block;text-align:center;margin-top:18px;color:#cbd3f5}
+.home{display:block;text-align:center;margin-top:22px;color:#cbd3f5}
+@media(max-width:640px){main{padding:14px 10px 28px}.grid{gap:10px}.card{border-radius:16px}.logo{padding:10px 8px 2px}.logo img{max-width:130px;max-height:56px}.body{padding:10px}.desc{font-size:13px;line-height:1.7}.desc strong{font-size:15px}a.offer{padding:10px 8px;font-size:14px;border-radius:10px}h1{font-size:24px}}
 </style>
 </head>
 <body><main>
 <h1>عروض الطيران</h1>
+<div class="grid">
 <section class="card">
 <div class="logo"><img src="https://cdn.arabyads.com/boostiny/campaigns/1784633025.jpg" alt="شعار طيران الرياض Riyadh Air"></div>
 <div class="body"><p class="desc"><strong>طيران الرياض — عروض مميزة</strong>خصم يصل إلى 20% على الرحلات إلى 16 وجهة. احجز في موعد أقصاه 3 يناير 2027، وسافر بين 20 ديسمبر 2026 و31 أكتوبر 2027 (مع استثناء تواريخ محددة).</p><a class="offer" href="https://o-287-7879-1.bstny.net" target="_blank" rel="noopener sponsored">افتح رابط العرض</a></div>
@@ -63,5 +66,6 @@ a.offer{display:block;border:0;border-radius:14px;padding:14px 18px;font-size:17
 <div class="logo"><img src="https://cdn.freebiesupply.com/logos/thumbs/2x/singapore-airlines-logo.png" alt="شعار الخطوط السنغافورية Singapore Airlines"></div>
 <div class="body"><p class="desc"><strong>الخطوط السنغافورية — عروض الرحلات</strong>فترة البيع الآن حتى 24 يناير 2027، والسفر من 1 يناير إلى 31 مايو 2027 لفترات مختارة (قد تسري فترات حظر). الأسعار الترويجية لحجوزات الذهاب والعودة وتشمل الضرائب والرسوم، إلى وجهات في آسيا وأستراليا وأمريكا وغيرها.</p><a class="offer" href="https://o-215-7879-1.bstny.net" target="_blank" rel="noopener sponsored">افتح رابط العرض</a></div>
 </section>
+</div>
 <a class="home" href="/">كل أكواد الخصم والعروض</a>
 </main></body></html>
